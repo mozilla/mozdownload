@@ -1,4 +1,4 @@
-mozinfo >= 1.2.3
+mozinfo >= 2.0.0
 mozilla-version >= 5.1.0
 progressbar2 >= 4.7.1
 redo == 3.0.1
